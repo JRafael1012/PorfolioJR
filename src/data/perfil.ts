@@ -2528,6 +2528,8 @@ export const proyectos: Proyecto[] = [
 
     titulo: 'Buscaminas Web',
 
+    imagen: 'img/proyectos/juego.png',
+
     estado: 'Web estÃ¡tica Â· Proyecto acadÃ©mico',
 
     descripcion:
@@ -2822,7 +2824,7 @@ export const proyectos: Proyecto[] = [
 
     titulo: 'El Enigma del Valle Perdido',
 
-    imagen: 'img/proyectos/juego.png',
+    imagen: 'img/proyectos/cuento.png',
 
     estado: 'Aventura de texto Â· Python',
 
