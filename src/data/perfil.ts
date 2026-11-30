@@ -236,9 +236,14 @@ export const perfil = {
     'MySQL',
   ],
   cv: {
-    label: 'Descargar CV',
-    // Hoja de vida ATS de una página, lista para imprimir en PDF.
-    href: 'cv-ats.html',
+    pdf: {
+      label: 'CV PDF',
+      href: 'Rafael_Arlant_Desarrollador_de_Software.pdf',
+    },
+    ats: {
+      label: 'CV ATS',
+      href: 'cv-ats.html',
+    },
   },
   meta: {
     title: 'Rafael.dev — Portafolio',
@@ -825,6 +830,66 @@ reconocimientos: [
   },
   medios: [
     {
+      titulo: 'Team Biosbot clasifica a la final nacional en SUBMERGED',
+      entidad: 'Instituto UNNO · UNIMINUTO',
+      periodo: 'Diciembre de 2024',
+      detalle:
+        'El equipo aparece clasificado a la final nacional 2024–2025 en las categorías Explore y Challenge, tras las regionales de Bogotá.',
+      enlace:
+        'https://unno.uniminuto.edu/stem-emocion-y-diversion-ninas-ninos-y-jovenes-brillantes-trabajan-en-la-solucion-de-retos-globales-en-first-lego-league-colombia-submerged/',
+      dirigidoA: 'equipo',
+    },
+    {
+      titulo: 'Team Biosbot representó a Colombia en el Asia Pacific Open Championship',
+      entidad: 'Instituto UNNO · UNIMINUTO',
+      periodo: 'Julio de 2024',
+      detalle:
+        'Crónica del viaje a Sídney (Australia), del 4 al 7 de julio de 2024, y del premio Zero Project recibido por la fundación.',
+      enlace:
+        'https://unno.uniminuto.edu/team-biosbot-una-apuesta-por-la-inclusion-social-a-traves-de-la-robotica/',
+      dirigidoA: 'equipo',
+    },
+    {
+      titulo: 'Tercer lugar en la final nacional de FIRST LEGO League Colombia',
+      entidad: 'Instituto UNNO · UNIMINUTO',
+      periodo: 'Marzo de 2024',
+      detalle:
+        'La final de la temporada Masterpiece: Team Biosbot de Bogotá quedó en tercer lugar y ganó cupo a un open internacional.',
+      enlace:
+        'https://unno.uniminuto.edu/emocion-y-creatividad-en-la-final-nacional-de-first-lego-league-colombia/',
+      dirigidoA: 'equipo',
+    },
+    {
+      titulo: 'La Fundación Biosbot recibe el premio Zero Project',
+      entidad: 'Instituto UNNO · UNIMINUTO',
+      periodo: 'Febrero de 2024',
+      detalle:
+        'El 23 de febrero, la fundación fue galardonada en la categoría Tecnología y Proyecto Innovador para la Inclusión Social.',
+      enlace:
+        'https://unno.uniminuto.edu/equipo-ganador-de-first-lego-league-recibe-premio-zero-project/',
+      dirigidoA: 'fundacion',
+    },
+    {
+      titulo: 'Campeones nacionales de FIRST LEGO League y rumbo a Brasil',
+      entidad: 'Revista Semana',
+      periodo: '22 de julio de 2022',
+      detalle:
+        'Reportaje sobre el equipo campeón de la temporada Cargo Connect y su búsqueda de fondos para el Open Internacional de Río de Janeiro.',
+      enlace:
+        'https://www.semana.com/nacion/articulo/jovenes-con-sindrome-de-asperger-autismo-y-labio-leporino-buscan-fondos-para-representar-a-colombia-en-torneo-de-robotica/202200/',
+      dirigidoA: 'equipo',
+    },
+    {
+      titulo: 'Team Biosbot, la robótica colombiana que compitió en Brasil',
+      entidad: 'Impacto TIC',
+      periodo: '25 de julio de 2022',
+      detalle:
+        'Perfil del club y del origen de Biosbot como proyecto de inclusión, tras quedar campeón nacional en Cargo Connect.',
+      enlace:
+        'https://impactotic.co/personas/team-biosbot-robotica-e-inclusion-imagen-de-colombia-en-brasil/',
+      dirigidoA: 'equipo',
+    },
+    {
       titulo: 'Apariciones en televisión',
       entidad: 'Varios canales',
       // El usuario confirma que fueron varios canales, pero no recuerda
@@ -907,7 +972,7 @@ export const stack: Tecnologia[] = [
  * PROYECTOS DE SOFTWARE.
  *
  * Las catorce tarjetas tienen descripción, problema, funcionalidades y stack;
- * FinovaTech, AutoAlDía y Reaction Race tienen `imagen`. No hay diagramas.
+ * FinovaTech, AutoAlDía, CursoTracker y Reaction Race tienen `imagen`. No hay diagramas.
  *
  * Siete tarjetas enlazan su repo real; las siete prácticas académicas (tres
  * webs, tres scripts Python y una evidencia PHP) no tienen repo público. RDV
@@ -921,6 +986,7 @@ export const proyectos: Proyecto[] = [
     titulo: 'CursoTracker',
     destacado: true,
     estado: 'SaaS · Fase 09: evaluación',
+    imagen: 'img/proyectos/cursotracker.png',
     descripcion:
       'SaaS multi-tenant para colegios y academias que gestiona estudiantes, cursos y notas y genera reportes y evidencias académicas en PDF/Excel. Web responsive, accesible desde cualquier dispositivo.',
     problema:
