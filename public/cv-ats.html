@@ -1,304 +1,153 @@
 <!doctype html>
 <html lang="es">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="robots" content="noindex" />
-    <title>Rafael Arlant — Hoja de vida ATS</title>
-    <style>
-      :root {
-        color-scheme: light;
-      }
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Jonatan Rafael Arlant Cortes - Hoja de vida ATS</title>
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: #fff; color: #111; }
+    body { font-family: Arial, Helvetica, sans-serif; font-size: 10.5pt; line-height: 1.35; }
+    main { max-width: 210mm; margin: 0 auto; padding: 14mm 14mm; }
+    h1 { margin: 0 0 2pt; font-size: 20pt; line-height: 1.1; letter-spacing: 0.2pt; }
+    .headline { margin: 0 0 4pt; font-size: 11pt; font-weight: 700; }
+    .contact { margin: 0 0 8pt; font-size: 9.5pt; }
+    .contact a { color: #111; text-decoration: none; }
+    h2 { margin: 10pt 0 4pt; padding-bottom: 2pt; border-bottom: 1px solid #444; font-size: 10.5pt; text-transform: uppercase; letter-spacing: 0.6pt; }
+    h3 { margin: 0; font-size: 10.5pt; }
+    p { margin: 0 0 4pt; }
+    ul { margin: 2pt 0 6pt 18pt; padding: 0; }
+    li { margin: 0 0 2pt; }
+    .item { margin: 0 0 7pt; break-inside: avoid; page-break-inside: avoid; }
+    .meta { font-size: 9.5pt; color: #222; margin-bottom: 2pt; }
+    .skills p { margin: 0 0 3pt; }
+    .label { font-weight: 700; }
+    @page { size: A4; margin: 10mm; }
+    @media print {
+      body { font-size: 10pt; }
+      main { max-width: none; padding: 0; }
+      a { color: #111; text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Jonatan Rafael Arlant Cortes</h1>
+    <p class="headline">Técnico en Desarrollo de Software | Desarrollador Web Full Stack Junior</p>
+    <p class="contact">
+      Bogotá, Colombia | +57 323 817 6273 | <a href="mailto:rafaelarlant1012@gmail.com">rafaelarlant1012@gmail.com</a> |
+      <a href="https://jrafael1012.github.io/PorfolioJR/">Portafolio</a> |
+      <a href="https://github.com/JRafael1012">GitHub</a> |
+      <a href="https://www.linkedin.com/in/rafael-arlant-cortes-b735412b3/">LinkedIn</a>
+    </p>
+  </header>
 
-      * {
-        box-sizing: border-box;
-      }
+  <section>
+    <h2>Perfil Profesional</h2>
+    <p>Técnico en Desarrollo de Software graduado con honores por el SENA (Ficha 3154526). Admitido en Ingeniería de Sistemas y Computación en la Universidad Central (inicio: 18 de enero de 2027). Experiencia desarrollando aplicaciones web y móviles con Python, PHP, JavaScript, TypeScript, React, Astro, Flutter y MySQL. Manejo el ciclo completo de desarrollo: levantamiento de requerimientos, modelado de datos, implementación, pruebas, control de versiones con Git y despliegue. Reconocido como Mejor Proyecto Final de Promoción y representante institucional en la Muestra de Proyectos de Articulación SENA 2026 (CENIGRAF).</p>
+  </section>
 
-      html {
-        background: #fff;
-      }
+  <section class="skills">
+    <h2>Habilidades Técnicas</h2>
+    <p><span class="label">Lenguajes:</span> Python, JavaScript, TypeScript, PHP, Java, C, C++, Dart, HTML5, CSS3, SQL.</p>
+    <p><span class="label">Frameworks y tecnologías:</span> React, Astro, Node.js, Next.js, Flask, Flutter, Tailwind CSS, Prisma.</p>
+    <p><span class="label">Bases de datos:</span> MySQL, MariaDB, SQLite, modelado de datos, consultas SQL.</p>
+    <p><span class="label">Herramientas:</span> Git, GitHub, XAMPP, Linux, Bash, PowerShell, Arduino, AutoCAD 2D y 3D.</p>
+    <p><span class="label">Prácticas:</span> desarrollo web responsive, APIs, autenticación, control de roles, pruebas, documentación técnica, despliegue.</p>
+  </section>
 
-      body {
-        margin: 0;
-        background: #fff;
-        color: #000;
-        font-family: Arial, Helvetica, sans-serif;
-        font-size: 10.5pt;
-        line-height: 1.32;
-      }
+  <section>
+    <h2>Proyectos Destacados</h2>
 
-      main {
-        width: min(100%, 210mm);
-        margin: 0 auto;
-        padding: 18mm 16mm;
-      }
+    <article class="item">
+      <h3>CursoTracker — SaaS de gestión académica</h3>
+      <p class="meta">Next.js 16, React 19, TypeScript, Tailwind 4, Prisma 6, MySQL/MariaDB, Auth.js | 2026</p>
+      <ul>
+        <li>Desarrollé un MVP multi-tenant para colegios y academias: estudiantes, cursos, notas, asistencia, reportes PDF/Excel y roles por institución.</li>
+        <li>Implementé autenticación, permisos por rol, aislamiento multi-tenant, auditoría de exportaciones y backups/restauración con mysqldump.</li>
+        <li>Validé calidad técnica: TypeScript sin errores, ESLint sin errores, 3/3 pruebas Vitest, build exitoso y smoke test 22/22 por rol.</li>
+      </ul>
+    </article>
 
-      h1,
-      h2,
-      h3,
-      p,
-      ul {
-        margin: 0;
-      }
+    <article class="item">
+      <h3>FinovaTech — Aplicación web de finanzas personales</h3>
+      <p class="meta">Python, Flask, MySQL, HTML5, CSS3, JavaScript | SENA, 2026</p>
+      <ul>
+        <li>Desarrollé una aplicación web para registrar ingresos y gastos, controlar presupuesto mensual y visualizar reportes financieros.</li>
+        <li>Participé en el ciclo completo: requerimientos, modelado de datos, lógica de negocio, interfaz, pruebas y documentación.</li>
+        <li>Reconocido como Mejor Proyecto Final de Promoción (Ficha 3154526) y representante institucional en la Muestra de Proyectos de Articulación SENA 2026 (CENIGRAF).</li>
+      </ul>
+    </article>
 
-      h1 {
-        font-size: 20pt;
-        letter-spacing: 0.2pt;
-      }
+    <article class="item">
+      <h3>AutoAlDía — App móvil de gestión vehicular</h3>
+      <p class="meta">Flutter, Dart, SQLite | 2026</p>
+      <ul>
+        <li>Construí una app móvil offline-first para gestionar vehículos: combustible, mantenimiento, gastos, documentos, seguros e impuestos.</li>
+        <li>Diseñé la persistencia local en SQLite, validaciones de negocio y navegación por módulos para uso sin conexión.</li>
+      </ul>
+    </article>
 
-      h2 {
-        margin-top: 13pt;
-        margin-bottom: 5pt;
-        padding-bottom: 2pt;
-        border-bottom: 1px solid #000;
-        font-size: 11pt;
-        text-transform: uppercase;
-        letter-spacing: 0.5pt;
-      }
+    <article class="item">
+      <h3>GYM Control — Sistema web de reservas de gimnasio</h3>
+      <p class="meta">Python, Flask, MySQL, HTML, CSS, JavaScript | 2026</p>
+      <ul>
+        <li>Implementé un sistema con roles de administrador, entrenador y cliente para registro, login, reservas y aprobación de sesiones.</li>
+        <li>Desarrollé reglas de negocio para reservas directas/asignadas, control de estados y validaciones por rol.</li>
+      </ul>
+    </article>
+  </section>
 
-      h3 {
-        font-size: 10pt;
-      }
+  <section>
+    <h2>Experiencia y Liderazgo</h2>
 
-      p {
-        margin-bottom: 4pt;
-      }
+    <article class="item">
+      <h3>Fundación Biosbot Robótica — Participante, líder y mentor</h3>
+      <p class="meta">Bogotá, Colombia | 2020 – Actualidad</p>
+      <ul>
+        <li>Seis años en robótica educativa y competencias STEAM: participante (2020–2024), líder de equipo (2024–2026) y mentor (2026–actualidad).</li>
+        <li>Resultados destacados: 1.er lugar WRO Future Innovator Senior (2026), 15.° lugar Open International FIRST LEGO League (Guadalajara, 2026) y 15.° lugar Asia Pacific Open Championship (Sydney, 2024).</li>
+        <li>Coordiné preparación técnica, presentaciones y trabajo en equipo; mentoría en programación, diseño, electrónica e investigación.</li>
+      </ul>
+    </article>
+  </section>
 
-      ul {
-        margin: 3pt 0 5pt;
-        padding-left: 15pt;
-      }
+  <section>
+    <h2>Educación</h2>
+    <article class="item">
+      <h3>Ingeniería de Sistemas y Computación — Universidad Central</h3>
+      <p class="meta">Admitido | Inicio: 18 de enero de 2027</p>
+    </article>
+    <article class="item">
+      <h3>Técnico en Desarrollo de Software — SENA (Ficha 3154526)</h3>
+      <p class="meta">2025 – 2026 | Graduado con Honores | Mejor Proyecto Final de Promoción</p>
+    </article>
+    <article class="item">
+      <h3>Bachillerato (Grado 11) — IED Los Naranjos</h3>
+      <p class="meta">Bogotá, Colombia | 2026</p>
+    </article>
+  </section>
 
-      li {
-        margin-bottom: 2pt;
-      }
+  <section>
+    <h2>Certificaciones</h2>
+    <ul>
+      <li>Desarrollo web con PHP — SENA (2026).</li>
+      <li>Apropiación de los conceptos en ciberseguridad — SENA (2026).</li>
+      <li>Controles y seguridad informática — SENA (2025).</li>
+      <li>Transformación de datos en modelos de inteligencia artificial — SENA (2025).</li>
+      <li>AutoCAD 2D y AutoCAD 3D — SENA (2025).</li>
+      <li>Aspectos básicos: Datos, datos, en todas partes — Google / Coursera (2025).</li>
+      <li>Cómo resolver problemas y tomar decisiones con eficacia — UC Irvine / Coursera (2025).</li>
+    </ul>
+  </section>
 
-      a {
-        color: #000;
-        text-decoration: underline;
-        text-underline-offset: 1pt;
-      }
-
-      header {
-        margin-bottom: 4pt;
-      }
-
-      .role {
-        font-size: 10pt;
-        font-weight: bold;
-      }
-
-      .contact {
-        font-size: 9pt;
-        line-height: 1.5;
-      }
-
-      .item {
-        margin-bottom: 7pt;
-        break-inside: avoid;
-        page-break-inside: avoid;
-      }
-
-      .meta {
-        font-size: 9pt;
-      }
-
-      @page {
-        size: A4;
-        margin: 11mm;
-      }
-
-      @media print {
-        body {
-          font-size: 9pt;
-          line-height: 1.24;
-        }
-
-        main {
-          width: auto;
-          margin: 0;
-          padding: 0;
-        }
-
-        h1 {
-          font-size: 17pt;
-        }
-
-        h2 {
-          margin-top: 9pt;
-          margin-bottom: 3pt;
-          font-size: 9.5pt;
-        }
-
-        h3 {
-          font-size: 9pt;
-        }
-
-        p,
-        ul,
-        li {
-          margin-bottom: 1.5pt;
-        }
-
-        a {
-          color: #000;
-          text-decoration: underline;
-        }
-
-        .contact,
-        .meta {
-          font-size: 8pt;
-        }
-      }
-    </style>
-  </head>
-  <body>
-    <main>
-      <header>
-        <h1>Rafael Arlant</h1>
-        <p class="role">
-          Técnico en Desarrollo de Software — Graduado con Honores
-        </p>
-        <p class="contact">
-          Bogotá, Colombia | +57 323 817 6273 |
-          <a href="mailto:rafaelarlant1012@gmail.com">rafaelarlant1012@gmail.com</a>
-          | <a href="https://jrafael1012.github.io/PorfolioJR/">Portafolio</a> |
-          <a href="https://github.com/JRafael1012">GitHub</a> |
-          <a href="https://www.linkedin.com/in/rafael-arlant-cortes-b735412b3/">LinkedIn</a>
-        </p>
-      </header>
-
-      <section>
-        <h2>Perfil Profesional</h2>
-        <p>
-          Técnico en Desarrollo de Software graduado con honores por el SENA
-          (Ficha 3154526) y estudiante de Ingeniería de Sistemas y Computación.
-          Construyo soluciones web funcionales con Python, PHP, JavaScript y
-          MySQL, aplicando el ciclo completo de desarrollo: levantamiento de
-          requerimientos, modelado de datos, implementación, pruebas y control
-          de versiones con Git. Reconocido como Mejor Proyecto Final de
-          Promoción y como representante institucional en la Muestra de
-          Proyectos de Articulación SENA 2026 (CENIGRAF). Aprendo rápido, trabajo
-          en equipo y oriento mi trabajo a problemas concretos.
-        </p>
-      </section>
-
-      <section>
-        <h2>Proyectos y Experiencia Práctica</h2>
-
-        <article class="item">
-          <h3>FinovaTech — Proyecto final de formación técnica, SENA (2026)</h3>
-          <p>
-            Aplicación web para organizar la información financiera de un
-            negocio: registro de ingresos y egresos, consulta de movimientos y
-            resúmenes para la toma de decisiones. Desarrollé el modelado de
-            datos, la lógica de negocio, la interfaz y las pruebas.
-          </p>
-          <ul>
-            <li>
-              Mejor Proyecto Final de Promoción (Ficha 3154526) y representante
-              institucional en la Muestra de Proyectos de Articulación SENA 2026
-              (CENIGRAF).
-            </li>
-            <li>
-              Stack: Python, PHP, MySQL, HTML5, CSS3, JavaScript y control de
-              versiones con Git.
-            </li>
-          </ul>
-        </article>
-
-        <article class="item">
-          <h3>Sistema Integral de Gestión Vehicular — Proyecto de software</h3>
-          <p>
-            Sistema web para registrar vehículos, propietarios y movimientos en
-            un único lugar, con consultas y actualización de estado desde el
-            navegador. Participé en el diseño de la base de datos, la lógica del
-            sistema, la interfaz y el control de cambios con Git.
-          </p>
-          <ul>
-            <li>Resuelve la dispersión y duplicidad de datos en el control vehicular.</li>
-            <li>Stack: PHP, MySQL, HTML5, CSS3, JavaScript y Git.</li>
-          </ul>
-        </article>
-
-        <article class="item">
-          <h3>Fundación Biosbot Robótica — Participante, líder y mentor (2020 — actualidad)</h3>
-          <p class="meta">
-            Seis años en robótica educativa: participante (2020 — 2024), líder
-            del equipo (2024 — 2026) y mentor de nuevos participantes (2026 —
-            actualidad).
-          </p>
-          <ul>
-            <li>
-              Como integrante y líder del equipo: 1.er lugar en WRO Future
-              Innovator Senior (2026), 15.º lugar en el Open International FIRST
-              LEGO League (Guadalajara, México, 2026) y 15.º lugar en el Asia
-              Pacific Open Championship (Sydney, Australia, 2024).
-            </li>
-            <li>
-              Como líder: organización, coordinación y preparación de
-              competencias y presentaciones; segundo lugar en Open BioBots
-              (2025) y campeonato regional y nacional en Cargo Connect
-              (2021 — 2022).
-            </li>
-            <li>
-              Como mentor: acompañamiento a quienes empiezan, compartiendo
-              programación, diseño, construcción, electrónica e investigación.
-            </li>
-            <li>Stack de robótica: Arduino, C++, Python, sensores y diseño 3D.</li>
-          </ul>
-        </article>
-      </section>
-
-      <section>
-        <h2>Habilidades Técnicas</h2>
-        <ul>
-          <li><strong>Lenguajes:</strong> Python, JavaScript, TypeScript, PHP, Java, C, C++, Dart, HTML5, CSS3.</li>
-          <li><strong>Frameworks y entornos:</strong> React, Astro, Node.js, Arduino, Android Studio, XAMPP.</li>
-          <li><strong>Bases de datos:</strong> MySQL, SQLite; modelado y consultas SQL.</li>
-          <li><strong>Control de versiones:</strong> Git, GitHub.</li>
-          <li><strong>Sistemas operativos:</strong> Linux, Kali Linux, Windows; Bash y PowerShell.</li>
-          <li><strong>CAD y diseño técnico:</strong> AutoCAD 2D y 3D.</li>
-          <li><strong>Robótica:</strong> sensores, electrónica, control de motores, prototipado y trabajo en equipo.</li>
-        </ul>
-      </section>
-
-      <section>
-        <h2>Formación Académica</h2>
-        <ul>
-          <li>
-            <strong>Ingeniería de Sistemas y Computación</strong> — Universidad
-            Central. En curso (2027 — actualidad).
-          </li>
-          <li>
-            <strong>Técnico en Desarrollo de Software</strong> — SENA, Ficha
-            3154526 (2025 — 2026). Graduado con Honores; Mejor Proyecto Final de
-            Promoción.
-          </li>
-          <li>
-            <strong>Bachillerato (Grado 11)</strong> — IED Los Naranjos, Bogotá
-            (2026).
-          </li>
-        </ul>
-      </section>
-
-      <section>
-        <h2>Certificaciones Destacadas</h2>
-        <ul>
-          <li>Desarrollo web con PHP — SENA (2026).</li>
-          <li>Apropiación de los conceptos en ciberseguridad — SENA (2026).</li>
-          <li>Controles y seguridad informática — SENA (2025).</li>
-          <li>Transformación de datos en modelos de inteligencia artificial — SENA (2025).</li>
-          <li>AutoCAD 2D y AutoCAD 3D — SENA (2025).</li>
-          <li>Aspectos básicos: Datos, datos en todas partes — Google, Coursera (2025).</li>
-          <li>Cómo resolver problemas y tomar decisiones con eficacia — University of California, Irvine, Coursera (2025).</li>
-        </ul>
-      </section>
-
-      <section>
-        <h2>Idiomas</h2>
-        <p>Español: nativo. Inglés: B1 según ICFES, en proceso de mejora.</p>
-      </section>
-    </main>
-  </body>
+  <section>
+    <h2>Idiomas</h2>
+    <p>Español: Nativo. | Inglés: B1 (ICFES), en proceso de mejora.</p>
+  </section>
+</main>
+</body>
 </html>
