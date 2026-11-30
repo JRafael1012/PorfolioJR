@@ -1272,7 +1272,7 @@ section[id] {
   gap: 14px;
   margin-bottom: 42px;
   flex-wrap: wrap;
-  max-width: 420px;
+  max-width: 100%;
 }
 
 .hero-meta {
@@ -5467,7 +5467,17 @@ section[id] {
 }
 
 .hero-buttons .btn {
-  flex: 1 1 200px;
+  flex: 1 1 180px;
+}
+
+@media (max-width: 720px) {
+  .hero-buttons {
+    max-width: 100%;
+  }
+
+  .hero-buttons .btn {
+    flex: 1 1 100%;
+  }
 }
 
 .photo.is-active {

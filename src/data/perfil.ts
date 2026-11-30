@@ -3954,7 +3954,7 @@ export const proyectos: Proyecto[] = [
 
 
 
-    imagen: 'img/proyectos/cursotracker.png',
+    imagen: 'img/proyectos/cursotracker.webp',
 
 
 
@@ -4118,7 +4118,7 @@ export const proyectos: Proyecto[] = [
 
 
 
-    imagen: 'img/proyectos/autoaldia-inicio.png',
+    imagen: 'img/proyectos/autoaldia-inicio.webp',
 
 
 
@@ -4278,7 +4278,7 @@ export const proyectos: Proyecto[] = [
 
 
 
-    imagen: 'img/proyectos/finovatech.jpeg',
+    imagen: 'img/proyectos/finovatech.webp',
 
 
 
@@ -4442,7 +4442,7 @@ export const proyectos: Proyecto[] = [
 
 
 
-    imagen: 'img/proyectos/rdvsystems.png',
+    imagen: 'img/proyectos/rdvsystems.webp',
 
 
 
@@ -4606,7 +4606,7 @@ export const proyectos: Proyecto[] = [
 
 
 
-    imagen: 'img/proyectos/gym.png',
+    imagen: 'img/proyectos/gym.webp',
 
 
 
@@ -4762,7 +4762,7 @@ export const proyectos: Proyecto[] = [
 
 
 
-    imagen: 'img/proyectos/nexfinjr.png',
+    imagen: 'img/proyectos/nexfinjr.webp',
 
 
 
@@ -4924,7 +4924,7 @@ export const proyectos: Proyecto[] = [
 
 
 
-    imagen: 'img/proyectos/reaction-race.png',
+    imagen: 'img/proyectos/reaction-race.webp',
 
 
 
@@ -5064,7 +5064,7 @@ export const proyectos: Proyecto[] = [
 
 
 
-    imagen: 'img/proyectos/juego.png',
+    imagen: 'img/proyectos/juego.webp',
 
 
 
@@ -5216,7 +5216,7 @@ export const proyectos: Proyecto[] = [
 
 
 
-    imagen: 'img/proyectos/quiz.png',
+    imagen: 'img/proyectos/quiz.webp',
 
 
 
@@ -5364,7 +5364,7 @@ export const proyectos: Proyecto[] = [
 
 
 
-    imagen: 'img/proyectos/ifec.png',
+    imagen: 'img/proyectos/ifec.webp',
 
 
 
@@ -5508,7 +5508,7 @@ export const proyectos: Proyecto[] = [
 
 
 
-    imagen: 'img/proyectos/reloj.png',
+    imagen: 'img/proyectos/reloj.webp',
 
 
 
@@ -5660,7 +5660,7 @@ export const proyectos: Proyecto[] = [
 
 
 
-    imagen: 'img/proyectos/cuento.png',
+    imagen: 'img/proyectos/cuento.webp',
 
 
 
@@ -5808,7 +5808,7 @@ export const proyectos: Proyecto[] = [
 
 
 
-    imagen: 'img/proyectos/calculadora.png',
+    imagen: 'img/proyectos/calculadora.webp',
 
 
 
@@ -5956,7 +5956,7 @@ export const proyectos: Proyecto[] = [
 
 
 
-    imagen: 'img/proyectos/calculadoraphp.png',
+    imagen: 'img/proyectos/calculadoraphp.webp',
 
 
 
