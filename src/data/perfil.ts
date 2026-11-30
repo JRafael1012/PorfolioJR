@@ -972,7 +972,8 @@ export const stack: Tecnologia[] = [
  * PROYECTOS DE SOFTWARE.
  *
  * Las catorce tarjetas tienen descripción, problema, funcionalidades y stack;
- * FinovaTech, AutoAlDía, CursoTracker y Reaction Race tienen `imagen`. No hay diagramas.
+ * FinovaTech, AutoAlDía, CursoTracker, GYM Control, RDV SYSTEMS y Reaction Race
+ * tienen `imagen`. No hay diagramas.
  *
  * Siete tarjetas enlazan su repo real; las siete prácticas académicas (tres
  * webs, tres scripts Python y una evidencia PHP) no tienen repo público. RDV
@@ -1108,6 +1109,7 @@ export const proyectos: Proyecto[] = [
   },
   {
     titulo: 'RDV SYSTEMS — Web corporativa',
+    imagen: 'img/proyectos/rdvsystems.png',
     estado: 'Sitio corporativo · GitHub Pages',
     descripcion:
       'Sitio de presentación para RDV SYSTEMS con servicios de presencia digital, software a la medida y soporte TI, precios estimados, portafolio, testimonios y contacto por WhatsApp.',
@@ -1148,6 +1150,7 @@ export const proyectos: Proyecto[] = [
   },
   {
     titulo: 'GYM Control',
+    imagen: 'img/proyectos/gym.png',
     estado: 'Web · v2.0',
     descripcion:
       'Aplicación web en Python (Flask) y MySQL para administrar un gimnasio: registro de clientes, inicio de sesión por correo, tres roles con permisos y gestión de reservas de entrenamientos con aprobación del administrador.',
